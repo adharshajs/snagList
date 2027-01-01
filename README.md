@@ -2,6 +2,17 @@
 
 SnagList keeps track of site defects (“snags”) for a flat, villa or other project. 🏠 Create a list from notes or photos, assign workers and check progress.
 
+## 🔌 How to connect (Claude, Free, Pro or Max)
+
+1. ⚙️ In Claude, go to *Customize > Connectors*.
+2. ➕ Select *Add, then **Add custom connector*.
+3. 🏷️ Enter *SnagList* as the name.
+4. 🔗 Paste your SnagList MCP server URL: <YOUR_SNAGLIST_SERVER_URL>
+5. ✅ Click *Continue*, then check the sign-in settings and finish adding it.
+6. 💬 Start a chat and ask: “Use SnagList to show all my snag lists.”
+
+🏢 On Team or Enterprise plans, an Owner adds the connector for the organisation first.
+
 ## ⚙️ How it works
 
 1. 📸 *Share the defects* as notes or photos with your AI assistant.
